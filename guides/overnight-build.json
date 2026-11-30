@@ -3,7 +3,7 @@
   "n": 6,
   "promise": "Your first overnight build: one big task planned before bed, finished while you sleep, with a report waiting in the morning.",
   "time": "30 minutes to plan, then it runs overnight",
-  "need": ["Claude on a paid plan that includes Claude Code", "A computer that can stay on overnight", "The zip pack from this page", "One big task made of files, like a set of pages, emails or documents"],
+  "need": ["Claude on a paid plan that includes Claude Code", "A computer that can stay on overnight", "The zip kit from this page", "One big task made of files, like a set of pages, emails or documents"],
   "forTech": "For the technical: the master prompt is a spec with a task list, acceptance checks and stop rules. It runs in Claude Code inside a copy of the project folder, writes a log as it goes, and a fresh session with no memory of the run verifies the result.",
   "intro": [
     "It's 10 PM. The list is longer than it was at 8 AM. The big task, the one that would really move things, has been at the bottom for weeks because it needs a whole clear day, and you don't have one.",

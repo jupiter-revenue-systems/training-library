@@ -3,7 +3,7 @@
   "n": 3,
   "promise": "A complete sales plan for one offer: the page copy, an order bump and an upsell, ready to build.",
   "time": "30 minutes",
-  "need": ["Claude or ChatGPT (free works)", "The zip pack from this page", "One offer you sell, or want to sell"],
+  "need": ["Claude or ChatGPT (free works)", "The zip kit from this page", "One offer you sell, or want to sell"],
   "forTech": "For the technical: the pack is a set of markdown files. START_HERE.md is a system-style brief that runs a one question at a time interview, then fills 3 templates: a long-form page, a checkout order bump and a post-purchase upsell.",
   "intro": [
     "You have an offer. People who hear you explain it say yes. But there's no page that explains it for you, so every sale needs you in the room.",
